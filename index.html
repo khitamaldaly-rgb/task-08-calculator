@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المهمة 01 - آلة حاسبة تفاعلية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="header-content">
+            <h1>المهمة 01 - آلة حاسبة تفاعلية</h1>
+            <p>الأسبوع 08 — أساسيات JavaScript</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="calculator">
+            <div class="calc-title">آلة حاسبة بلغة JAVASCRIPT</div>
+            
+            <div class="display-screen" id="display" dir="ltr">0</div>
+
+            <div class="buttons-grid" dir="ltr">
+                <button class="btn btn-clear" data-action="clear">C</button>
+                <button class="btn btn-backspace" data-action="backspace">⌫</button>
+                <button class="btn btn-operator" data-operator="%">%</button>
+                <button class="btn btn-operator" data-operator="/">÷</button>
+
+                <button class="btn btn-number" data-number="7">7</button>
+                <button class="btn btn-number" data-number="8">8</button>
+                <button class="btn btn-number" data-number="9">9</button>
+                <button class="btn btn-operator" data-operator="*">×</button>
+
+                <button class="btn btn-number" data-number="4">4</button>
+                <button class="btn btn-number" data-number="5">5</button>
+                <button class="btn btn-number" data-number="6">6</button>
+                <button class="btn btn-operator" data-operator="-">−</button>
+
+                <button class="btn btn-number" data-number="1">1</button>
+                <button class="btn btn-number" data-number="2">2</button>
+                <button class="btn btn-number" data-number="3">3</button>
+                <button class="btn btn-operator" data-operator="+">+</button>
+
+                <button class="btn btn-number btn-zero" data-number="0">0</button>
+                <button class="btn btn-number" data-number=".">.</button>
+
+                <button class="btn btn-equals" data-action="equals">=</button>
+            </div>
+        </div>
+
+        <div class="shortcuts-box">
+            <h3>اختصارات لوحة المفاتيح</h3>
+            <p>استخدم <span>0-9</span> لإدخال الأرقام، و <span>/ * - +</span> للعمليات الحسابية، و <span>Enter</span> أو <span>=</span> لحساب النتيجة، و <span>Escape</span> للمسح، و <span>Backspace</span> لحذف آخر رقم.</p>
+        </div>
+    </main>
+
+    <footer class="bottom-footer">
+        جامعة الأقصى — تصميم وإدارة مواقع الإنترنت 1
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
